@@ -67,3 +67,26 @@ h2{font-size:30px;margin-bottom:20px}
 article{padding:24px}
 .split p{font-size:16px}
 }
+.feature,.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,64px);align-items:center}
+.feature{border-bottom:1px solid #dce6f0}
+.feature img,.story img{width:100%;display:block;border-radius:14px;aspect-ratio:3/2;object-fit:cover}
+.feature h2{margin:15px 0}
+.more{color:#0648b9}
+.more:hover{text-decoration:underline}
+.story{max-width:900px}
+.story h1{font-size:clamp(32px,4vw,54px);margin:24px 0}
+.story h2{font-size:clamp(24px,3vw,32px);margin:44px 0 18px}
+.story p,.story ul{font-size:18px;line-height:1.75;color:#314561;margin:20px 0}
+.story ul{padding-left:24px}
+.story li{margin:6px 0}
+.story li::marker{color:#008457}
+.story figure{margin:25px 0}
+figcaption{margin-top:8px;text-align:center;color:#51627a;font-size:15px}
+.pair{gap:22px;align-items:start}
+.pair figure{margin:0}
+.story .credit{border-top:1px solid #dce6f0;padding-top:24px;font-size:16px}
+@media(max-width:1190px){nav{gap:14px;font-size:14px}}
+@media(max-width:760px){
+.feature,.pair{grid-template-columns:1fr}
+.story p,.story ul{font-size:16px}
+}
