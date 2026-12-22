@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IRETAS.com | Viện Nghiên cứu, Đào tạo và Cung ứng nhân lực chất lượng cao</title>
+<meta name="description" content="Tìm hiểu ba lĩnh vực hoạt động của IRETAS gồm nghiên cứu nhu cầu nhân lực, đào tạo kỹ năng và kết nối tuyển dụng.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="home">
+<header><div class="wrap bar">
+<a href="#home"><img src="logo.png" alt="IRETAS.com" width="214"></a>
+<button id="toggle" aria-expanded="false" aria-controls="nav">☰ Menu</button>
+<nav id="nav"><a href="#home">Trang chủ</a><a href="#about">Giới thiệu</a><a href="#research">Nghiên cứu</a><a href="#training">Đào tạo</a><a href="#talent">Cung ứng nhân lực</a></nav>
+<a class="btn" href="#faq">Hỏi đáp <span>→</span></a>
+</div></header>
+<main>
+<section class="hero">
+<div class="photo"><img src="banner.webp" alt="Giảng viên và học viên thực hành với cánh tay robot"></div>
+<div class="wrap"><div class="copy">
+<small>VỀ IRETAS</small>
+<h1>Viện Nghiên cứu,<br>Đào tạo và Cung ứng<br><em>nhân lực chất lượng cao</em></h1>
+<p>Kết nối nghiên cứu với thực hành, giúp người học phát triển kỹ năng theo nhu cầu của doanh nghiệp.</p>
+<a class="btn" href="#fields">Khám phá lĩnh vực <span>↓</span></a>
+</div></div>
+</section>
+<section id="fields" class="wrap block">
+<small>HOẠT ĐỘNG CỦA VIỆN</small>
+<h2>Lĩnh vực trọng tâm</h2>
+<div class="grid">
+<article id="research">
+<svg viewBox="0 0 32 32"><circle cx="13" cy="13" r="10"/><path d="M20 20l9 9M8 16v-3m5 3V8m5 8v-5"/></svg>
+<h3>Nghiên cứu</h3>
+<p>Phân tích nhu cầu tuyển dụng và những kỹ năng mà thị trường lao động đang cần.</p>
+<details><summary>Tìm hiểu thêm</summary>Đối chiếu mô tả công việc với năng lực của người học để xác định những kỹ năng cần bổ sung vào chương trình đào tạo.</details>
+</article>
+<article id="training">
+<svg viewBox="0 0 32 32"><path d="M2 11l14-7 14 7-14 7zM7 14v9q9 7 18 0v-9m5-3v11"/></svg>
+<h3>Đào tạo</h3>
+<p>Phát triển kỹ năng nghề nghiệp qua bài tập thực hành và tình huống tại nơi làm việc.</p>
+<details><summary>Tìm hiểu thêm</summary>Người học có thể rèn luyện cách phối hợp nhóm, giải quyết vấn đề và trình bày kết quả thông qua dự án mô phỏng công việc.</details>
+</article>
+<article id="talent">
+<svg viewBox="0 0 32 32"><circle cx="13" cy="10" r="6"/><path d="M2 28v-2a11 8 0 0 1 22 0v2M22 5q9 5 0 10m2 4q6 2 6 8"/></svg>
+<h3>Cung ứng nhân lực</h3>
+<p>Kết nối ứng viên với doanh nghiệp dựa trên chuyên môn, kinh nghiệm và mục tiêu nghề nghiệp.</p>
+<details><summary>Tìm hiểu thêm</summary>Doanh nghiệp xác định yêu cầu của vị trí. Ứng viên dùng hồ sơ, sản phẩm và kinh nghiệm dự án để thể hiện năng lực phù hợp.</details>
+</article>
+</div>
+</section>
+<section id="about"><div class="wrap block split"><div><small>GIỚI THIỆU</small><h2>Về Viện IRETAS</h2></div>
+<p>IRETAS hướng đến việc gắn đào tạo với nhu cầu sử dụng nhân lực. Từ những công việc cụ thể tại doanh nghiệp, Viện xác định kỹ năng cần thiết, xây dựng nội dung thực hành và kết nối người học với cơ hội nghề nghiệp phù hợp.</p></div></section>
+<section class="wrap block split" id="faq"><h2>Câu hỏi thường gặp</h2><div>
+<details><summary>Người học nên bắt đầu từ đâu?</summary>Chọn một vị trí bạn muốn ứng tuyển, đọc các yêu cầu và so sánh với những việc bạn đã làm được. Ưu tiên rèn luyện kỹ năng còn thiếu qua một dự án nhỏ.</details>
+<details><summary>Doanh nghiệp cần chuẩn bị gì khi tìm nhân lực?</summary>Chuẩn bị mô tả công việc, số lượng cần tuyển, kỹ năng bắt buộc, địa điểm làm việc, mức thu nhập và thời gian dự kiến tiếp nhận.</details>
+<details><summary>Ứng viên nên đưa gì vào hồ sơ năng lực?</summary>Chọn các dự án sát với vị trí ứng tuyển. Nêu rõ vai trò của bạn, công cụ đã sử dụng và kết quả đạt được ở từng dự án.</details>
+</div></section>
+</main>
+<footer><div class="wrap bar">© IRETAS.com <a href="#home">Về đầu trang ↑</a></div></footer>
+<script>
+const menu = document.querySelector('#toggle');
+const nav = document.querySelector('nav');
+function show(open) {
+  menu.setAttribute('aria-expanded', String(open));
+  nav.classList.toggle('open', open);
+}
+menu.onclick = () => show(!nav.classList.contains('open'));
+document.addEventListener('click', e => {if (!menu.contains(e.target)) show(false)});
+document.addEventListener('keydown', e => {if(e.key==='Escape') show(false)});
+function update() {
+  for(const link of nav.children) link.classList.toggle('active', link.hash === (location.hash || '#home'));
+  const target = document.getElementById(location.hash.slice(1));
+  if(target?.matches('article')) target.querySelector('details').open = true;
+}
+window.addEventListener('hashchange',update);
+update();
+</script>
+</body></html>
