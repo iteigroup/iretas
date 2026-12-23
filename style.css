@@ -123,3 +123,7 @@ footer .bar{font-size:14px}
 .footer-info{grid-template-columns:1fr}
 footer .bar{font-size:13px}
 }
+@media(max-width:800px){
+.phones{flex-direction:column;width:fit-content}
+.phones a{justify-content:center;min-width:156px}
+}
