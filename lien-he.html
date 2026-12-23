@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liên hệ IRETAS | 233 Hoàng Cầu, Hà Nội</title>
+<meta name="description" content="Liên hệ Viện IRETAS tại tầng 3, phòng 303, 233 Hoàng Cầu, Đống Đa, Hà Nội. Xem bản đồ, chỉ đường và thông tin liên lạc.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="home">
+<header><div class="wrap bar">
+<a href="index.html#home"><img src="logo.png" alt="IRETAS.com" width="214"></a>
+<button id="toggle" aria-expanded="false" aria-controls="nav">☰ Menu</button>
+<nav id="nav"><a href="index.html#home">Trang chủ</a><a href="index.html#about">Giới thiệu</a><a href="index.html#research">Nghiên cứu</a><a href="index.html#training">Đào tạo</a><a href="index.html#talent">Cung ứng nhân lực</a><a href="index.html#news">Tin tức</a><a class="active" aria-current="page" href="lien-he.html">Liên hệ</a></nav>
+<a class="btn" href="index.html#faq">Hỏi đáp <span>→</span></a>
+</div></header>
+<main class="reach">
+<div class="wrap block location">
+<section>
+<small>VĂN PHÒNG HÀ NỘI</small>
+<h1>Liên hệ IRETAS</h1>
+<address>
+<div><strong>Địa chỉ</strong>Tầng 3, phòng 303, 233 Hoàng Cầu,<br>Đống Đa, Hà Nội</div>
+<div><strong>Điện thoại</strong>
+<div class="phones"><a href="tel:0976902268">0976 902 268</a><a href="tel:0912345678">0912 345 678</a></div></div>
+<div><strong>Email</strong><a class="more" href="mailto:contact@iretas.com">contact@iretas.com</a></div>
+</address>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=233+Ho%C3%A0ng+C%E1%BA%A7u%2C+%C4%90%E1%BB%91ng+%C4%90a%2C+H%C3%A0+N%E1%BB%99i">Chỉ đường trên Google Maps <span>→</span></a>
+</section>
+<iframe title="Bản đồ 233 Hoàng Cầu, Đống Đa, Hà Nội" src="https://www.google.com/maps?q=233+Ho%C3%A0ng+C%E1%BA%A7u%2C+%C4%90%E1%BB%91ng+%C4%90a%2C+H%C3%A0+N%E1%BB%99i&amp;hl=vi&amp;z=17&amp;output=embed" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+</main>
+<footer><div class="wrap bar">© IRETAS.com <a href="index.html">Về trang chủ →</a></div></footer>
+<script>
+const menu = document.querySelector('#toggle');
+const nav = document.querySelector('nav');
+function show(open) {
+  menu.setAttribute('aria-expanded', String(open));
+  nav.classList.toggle('open', open);
+}
+menu.onclick = () => show(!nav.classList.contains('open'));
+document.addEventListener('click', e => {if (!menu.contains(e.target)) show(false)});
+document.addEventListener('keydown', e => {if(e.key==='Escape') show(false)});
+</script></body></html>

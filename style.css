@@ -90,16 +90,22 @@ figcaption{margin-top:8px;text-align:center;color:#51627a;font-size:15px}
 .feature,.pair{grid-template-columns:1fr}
 .story p,.story ul{font-size:16px}
 }
-.contact{padding:40px 0;border-bottom:1px solid #ffffff38}
-.contact h2{font-size:28px;margin:0 0 24px}
-.contact address{display:grid;grid-template-columns:1.6fr 1fr auto;gap:24px;font-style:normal}
-.contact strong{display:block;color:#79e6c2;font-size:14px;margin-bottom:4px}
-.contact a{font-weight:400;font-size:17px}
-.contact a:hover,.contact a:focus-visible{text-decoration:underline}
 @media(min-width:1051px) and (max-width:1280px){nav{gap:12px;font-size:14px}}
-@media(max-width:760px){.contact address{grid-template-columns:1fr}}
 .phones{display:flex;flex-wrap:wrap;gap:10px}
-.phones a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:1px solid #79e6c266;border-radius:9px;background:#ffffff0c;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.phones a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:1px solid #b0dbd0;border-radius:9px;background:#edfaf6;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
 .phones a:hover,.phones a:focus-visible{background:#79e6c2;color:#082653;text-decoration:none}
-@media(max-width:960px){.contact address{grid-template-columns:1fr}}
 @media(max-width:360px){.phones a{font-size:16px;padding:0 8px}}
+.reach{background:linear-gradient(115deg,#f2f8ff,white 60%)}
+.location{display:grid;grid-template-columns: minmax(340px,2fr) 3fr;gap:5vw;align-items:center;min-height:calc(100vh - 164px)}
+.location h1{font-size:clamp(34px,4vw,54px)}
+.location address{font:normal 18px/1.55 Arial,sans-serif;margin:28px 0}
+.location address>div{border-top:1px solid #dce6f0;padding:15px 0}
+.location strong{display:block;color:#526781;font-size:15px;margin-bottom:5px}
+.location iframe{width:100%;height:clamp(480px,62vh,670px);border:1px solid #dce6f0;border-radius:20px;background:#edf4fb;box-shadow:0 14px 42px #10265a12}
+@media(max-width:800px){
+.location{grid-template-columns:100%;gap:28px}
+.location iframe{height:360px}
+.location address{font-size:16px;margin:18px 0}
+.location .btn{padding:11px 15px}
+}
+footer .bar{font-size:14px}
