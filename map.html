@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IRETAS.com · 233 Hoàng Cầu</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin>
+<style>
+html,body,#office{height:100%;margin:0}
+.office-pin{text-align:center;filter:drop-shadow(0 2px 3px #08265355)}
+.office-pin span{display:block;background:#082653;color:white;border:2px solid white;border-radius:9px;font:700 16px/30px Arial,sans-serif}
+.office-pin svg{margin-top:4px}
+</style>
+</head>
+<body>
+<div id="office"><a target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=21.0139935&amp;mlon=105.8191209#map=18/21.0139935/105.8191209">IRETAS.com · 233 Hoàng Cầu</a></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin></script>
+<script>
+if (window.L) {
+  const center = [21.0139935, 105.8191209];
+  document.querySelector('#office').replaceChildren();
+  const map = L.map('office', {maxZoom: 19});
+  // One zoom level doubles the scale of the previous embedded view.
+  const bounds = [[21.012660167,105.8171209],[21.015326833,105.8211209]];
+  map.setView(center, map.getBoundsZoom(bounds) + 1);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
+  }).addTo(map);
+  const icon = L.divIcon({
+    className: 'office-pin', iconSize: [126,78], iconAnchor: [63,78],
+    html: '<span>IRETAS.com</span><svg width="34" height="40" viewBox="0 0 34 40" aria-hidden="true"><path fill="#00845c" stroke="white" stroke-width="2" d="M17 39C14 35 1 25 1 17a16 16 0 1 1 32 0C33 25 20 35 17 39Z"/><circle cx="17" cy="17" r="6" fill="white"/></svg>'
+  });
+  L.marker(center, {icon, title:'IRETAS.com · 233 Hoàng Cầu',interactive:false,keyboard:false}).addTo(map);
+}
+</script>
+</body>
+</html>
