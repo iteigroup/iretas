@@ -127,3 +127,9 @@ footer .bar{font-size:13px}
 .phones{flex-direction:column;width:fit-content}
 .phones a{justify-content:center;min-width:156px}
 }
+header .bar{height:106px}
+header img{width:288px;margin-left:-8px}
+.hero .copy p{max-width:100%;color:#007446;font:bold italic clamp(17px,1.7vw,25px)/1.4 Arial,sans-serif}
+@media(max-width:1400px){header nav{gap:14px;font-size:14px}header img{width:245px}}
+@media(max-width:1190px){header img{width:212px}header .bar{height:84px}}
+@media(max-width:1050px){header img{width:min(63vw,248px)}header .bar{height:min(25vw,94px)}}

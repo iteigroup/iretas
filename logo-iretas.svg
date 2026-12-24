@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 427" fill="#041d53">
+<title>IRETAS – Kết nối Tri thức – Kiến tạo Giá trị</title>
+<rect width="1280" height="427" fill="white"/>
+<circle cx="215" cy="90" r="40" fill="#ffb900"/>
+<path fill="#009780" d="M104 82Q217 207 331 82C317 128 233 175 218 305C204 178 117 127 104 82"/>
+<path fill="#002c67" d="M69 182Q208 191 216 347Q180 285 69 302ZM368 182Q230 191 220 347Q257 284 368 300ZM69 307Q166 293 216 355Q154 306 69 316ZM368 306Q269 291 221 355Q283 306 368 315Z"/>
+<path fill="#ffb700" d="M57 278C-1 378 245 392 345 327C211 421-28 383 57 278M371 345h65v4h-65zM1153 345h67v4h-67z"/>
+<path fill-rule="evenodd" d="M397 80h5v236h-5zM445 66h42v138h-42zM506 66H582C647 66 653 137 604 153L643 204H594L562 156H548V204H506ZM548 94V129H574C601 129 601 94 574 94ZM649 66H759V95H690V119H755V149H690V173H764V204H649ZM767 66H896V96H852V204H810V96H767ZM883 180L939 66H980L1012 138Q986 136 967 140L956 116L939 150Q909 159 883 180M979 162L1019 150L1043 204H999ZM1168 78L1150 105C1126 87 1089 87 1089 103C1089 124 1174 110 1174 163C1174 215 1086 221 1040 185L1057 153C1090 184 1124 185 1124 169C1124 148 1041 163 1041 107C1041 59 1126 48 1168 78"/>
+<path fill="#078140" d="M868 203Q932 127 1038 145Q938 163 916 203Z"/>
+<path fill="#007446" stroke="#ffb600" stroke-width="3" d="M439 377L458 334Q464 318 481 318H1150L1129 361Q1122 377 1104 377Z"/>
+<g font-family="Arial,sans-serif" font-weight="bold" font-size="38" stroke="currentColor" color="#041d53" stroke-width="1">
+<text x="430" y="249" textLength="774" lengthAdjust="spacingAndGlyphs">VIỆN NGHIÊN CỨU, ĐÀO TẠO VÀ CUNG ỨNG</text>
+<text x="531" y="293" textLength="546" lengthAdjust="spacingAndGlyphs">NHÂN LỰC CHẤT LƯỢNG CAO</text>
+<text x="485" y="361" font-size="41" font-style="italic" stroke="none" fill="white" textLength="619" lengthAdjust="spacingAndGlyphs">Kết nối Tri thức – Kiến tạo Giá trị</text>
+</g></svg>
