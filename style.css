@@ -92,9 +92,9 @@ figcaption{margin-top:8px;text-align:center;color:#51627a;font-size:15px}
 }
 @media(min-width:1051px) and (max-width:1280px){nav{gap:12px;font-size:14px}}
 .phones{display:flex;flex-wrap:wrap;gap:10px}
-.phones a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:1px solid #b0dbd0;border-radius:9px;background:#edfaf6;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.phones a,.phones span{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:1px solid #b0dbd0;border-radius:9px;background:#edfaf6;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
 .phones a:hover,.phones a:focus-visible{background:#79e6c2;color:#082653;text-decoration:none}
-@media(max-width:360px){.phones a{font-size:16px;padding:0 8px}}
+@media(max-width:360px){.phones a,.phones span{font-size:16px;padding:0 8px}}
 .reach{background:linear-gradient(115deg,#f2f8ff,white 60%)}
 .location{display:grid;grid-template-columns: minmax(340px,2fr) 3fr;gap:5vw;align-items:center;min-height:calc(100vh - 164px)}
 .location h1{font-size:clamp(34px,4vw,54px)}
@@ -125,7 +125,7 @@ footer .bar{font-size:13px}
 }
 @media(max-width:800px){
 .phones{flex-direction:column;width:fit-content}
-.phones a{justify-content:center;min-width:156px}
+.phones a,.phones span{justify-content:center;min-width:156px}
 }
 header .bar{height:106px}
 header img{width:288px;margin-left:-8px}
@@ -133,3 +133,4 @@ header img{width:288px;margin-left:-8px}
 @media(max-width:1400px){header nav{gap:14px;font-size:14px}header img{width:245px}}
 @media(max-width:1190px){header img{width:212px}header .bar{height:84px}}
 @media(max-width:1050px){header img{width:min(63vw,248px)}header .bar{height:min(25vw,94px)}}
+.phones span{background:#f3f6fa;border-color:#dce6f0;color:#475b74}
