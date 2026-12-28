@@ -116,16 +116,31 @@ header img{width:min(62vw,228px)}header .bar{height:82px}
 .institute>div{position:absolute;top:100%;left:-16px;background:white;min-width:212px;padding:6px 0;border-top:3px solid var(--gold);box-shadow:0 10px 25px #061f4826}
 .institute a{display:block;padding:12px 18px;border:0}
 .institute a:hover,.institute a:focus-visible{background:#eef7f5}
-.leaders{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.leaders>div{padding:26px 30px;background:#f1f5f4;border-top:3px solid var(--teal)}
-.leaders h3{margin:0 0 8px}
-.leaders p{margin:0;color:var(--teal);font-weight:600}
 #faq{border-top:1px solid var(--line)}
 @media(max-width:1050px){
 nav.open{max-height:75vh;overflow-y:auto}
 .institute>div{position:static;box-shadow:none;border:0;background:#f1f5f4}
 }
-@media(max-width:720px){
-.leaders{grid-template-columns:1fr;gap:16px}
-.leaders>div{padding:20px}
+
+.directory{padding:44px 0 64px;background:#f1f5f4;text-align:center}
+.directory small{justify-content:center}
+.directory small:after{content:"";width:36px;height:3px;background:var(--gold)}
+.directory h1{font-size:clamp(36px,4vw,54px);margin:8px 0 32px}
+.profiles{display:grid;grid-template-columns:1fr 1fr;max-width:774px;margin:auto;gap:36px}
+.profiles figure{margin:0;background:white;box-shadow:0 8px 24px #061f4809}
+.portrait{overflow:hidden;aspect-ratio:0.87;position:relative}
+.portrait img{position:absolute;top:0;left:0;width:200%;max-width:none;display:block}
+.profiles figure+figure img{left:-100%}
+.profiles figcaption{border-top:3px solid var(--teal);padding:22px 12px 26px}
+.profiles h2{font-size:clamp(23px,2.1vw,30px);margin:0 0 6px}
+.profiles p{margin:0;color:var(--teal);font-weight:600}
+.institute:has([aria-current]) summary,.institute [aria-current]{color:var(--teal)}
+@media(max-width:700px){
+.directory{padding:30px 0 42px}
+.profiles{grid-template-columns:1fr;max-width:380px;gap:24px}
+.directory h1{margin-bottom:24px}
+.profiles figcaption{padding:18px 8px}
+.profiles p{font-size:15px}
 }
+.leader-call{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;margin-top:12px;background:#edf8f5;border:1px solid #aed7cf;border-radius:8px;font-variant-numeric:tabular-nums}
+.leader-call:hover,.leader-call:focus-visible{background:var(--teal);color:white}

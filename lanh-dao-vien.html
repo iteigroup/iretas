@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lãnh đạo Viện | IRETAS</title>
+<meta name="description" content="Lãnh đạo Viện IRETAS – Viện trưởng Đinh Khắc Tuấn và Phó Viện trưởng thường trực Anh Bình.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="academic.css">
+</head>
+<body id="home">
+<header><div class="wrap bar">
+<a href="index.html#home"><img src="logo-iretas.svg" alt="IRETAS – Kết nối Tri thức – Kiến tạo Giá trị" width="214"></a>
+<button id="toggle" aria-expanded="false" aria-controls="nav">☰ Menu</button>
+<nav id="nav"><details class="institute"><summary>Về Viện</summary>
+<div><a href="index.html#about">Giới thiệu chung</a><a aria-current="page" href="lanh-dao-vien.html">Lãnh đạo Viện</a></div>
+</details><a href="index.html#research">Nghiên cứu</a><a href="index.html#training">Đào tạo</a><a href="index.html#talent">Cung ứng nhân lực</a><a href="index.html#news">Tin tức</a><a href="index.html#faq">Hỏi đáp</a><a class="contact" href="lien-he.html">Liên hệ <span aria-hidden="true">→</span></a></nav>
+</div></header>
+<main class="directory">
+<div class="wrap">
+<small><a href="index.html#about">VỀ VIỆN</a></small>
+<h1>Lãnh đạo Viện</h1>
+<div class="profiles">
+<figure>
+<div class="portrait"><img src="lanh-dao.png" alt="Ông Đinh Khắc Tuấn"></div>
+<figcaption><h2>Ông Đinh Khắc Tuấn</h2><p>Viện trưởng</p></figcaption>
+</figure>
+<figure>
+<div class="portrait"><img src="lanh-dao.png" alt="Bà Anh Bình"></div>
+<figcaption><h2>Bà Anh Bình</h2><p>Phó Viện trưởng thường trực</p><a class="leader-call" href="tel:0986662668" aria-label="Gọi bà Anh Bình 0986 662 668">0986 662 668</a></figcaption>
+</figure>
+</div>
+</div>
+</main>
+<footer id="contact">
+<address class="wrap footer-info">
+<div><strong>Địa chỉ:</strong><a href="lien-he.html#map">Tầng 3, phòng 303, 233 Hoàng Cầu, Đống Đa, Hà Nội</a></div>
+<div><strong>Điện thoại:</strong><div class="phones"><a href="tel:0976902268">0976 902 268</a><span>0123 xxx xxx</span><span>0912 xxx xxx</span></div></div>
+<div><strong>Email:</strong><a href="mailto:contact@iretas.com">contact@iretas.com</a></div>
+</address>
+<div class="wrap bar">© IRETAS.com <a href="index.html">Về trang chủ →</a></div></footer>
+<script>
+const menu = document.querySelector('#toggle');
+const nav = document.querySelector('nav');
+const institute = nav.querySelector('.institute');
+function show(open) {
+  if (!open) institute.open = false;
+  menu.setAttribute('aria-expanded', String(open));
+  nav.classList.toggle('open', open);
+}
+menu.onclick = () => show(!nav.classList.contains('open'));
+document.addEventListener('click', e => {if (!menu.contains(e.target) && !e.target.closest(".institute summary")) show(false)});
+document.addEventListener('keydown', e => {if (e.key !== 'Escape') return;
+  if (institute.open) {
+    institute.open = false;
+    institute.querySelector('summary').focus();
+  } else if (nav.classList.contains('open')) {
+    show(false);
+    menu.focus();
+  }});
+</script></body></html>
