@@ -1,10 +1,47 @@
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/be-400.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/be-600.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Be Vietnam Pro';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/be-700.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/lora-italic.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(fonts/lora.woff2) format('woff2');
+}
+
+body,button,.location address{font-family:'Be Vietnam Pro',Arial,sans-serif}
 :root{--navy:#061f48;--teal:#006f60;--gold:#ffbd25;--line:#cbd6dc}
 body{color:var(--navy)}
 .wrap{max-width:1380px;width:88%}
 header{box-shadow:none;border-top:5px solid var(--navy)}
 header .bar{height:100px}
 header img{width:264px}
-header nav{gap:clamp(15px,2.1vw,40px);font-size:15px}
+header nav{gap:clamp(15px,1.7vw,38px);font-size:15px}
 nav a{white-space:nowrap}
 nav a:hover,nav .active{color:var(--teal)}
 .btn,.contact{display:inline-flex;align-items:center;gap:22px;color:white;background:var(--teal);padding:12px 23px;border:0;border-radius:0}
@@ -15,8 +52,8 @@ nav a:hover,nav .active{color:var(--teal)}
 small{color:var(--teal);font-size:12px;letter-spacing:1.8px}
 small:before{background:var(--gold);width:36px}
 .lead small{color:white;letter-spacing:3px;font-size:14px}
-h1,h2,h3,.story h1,.story h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.03em}
-.lead h1{font-size:min(5.1vw,84px);margin:26px 0 18px;line-height:1.1}
+h1,h2,h3,.story h1,.story h2{font-family:Lora,serif;font-weight:500;letter-spacing:-.02em;line-height:1.32}
+.lead h1{font-size:min(4.5vw,76px);margin:26px 0 18px;line-height:1.26}
 .lead i{display:block;color:#89e2cc;white-space:nowrap}
 .lead p{font-size:clamp(17px,1.4vw,22px);color:#eff4fa;max-width:23em;line-height:1.5;margin-bottom:32px}
 .lead .btn{background:var(--gold);color:var(--navy);gap:32px}
@@ -27,8 +64,8 @@ h1,h2,h3,.story h1,.story h2{font-family:Georgia,'Times New Roman',serif;font-we
 .paths a{display:flex;align-items:center;gap:20px;padding:0 2.6vw;border-right:1px solid var(--line)}
 .paths a:first-child{padding-left:0}
 .paths a:last-child{padding-right:0;border:none}
-.paths b{font:normal clamp(22px,2vw,34px) Georgia,'Times New Roman',serif;letter-spacing:-.03em}
-.paths span{margin-left:auto;color:var(--teal);font-size:26px}
+.paths b{font:normal clamp(22px,1.8vw,32px) Lora,serif;font-weight:500;letter-spacing:-.03em}
+.paths span{margin-left:auto;margin-right:9px;color:var(--teal);font-size:26px}
 .paths svg,article svg{width:44px;background:none;padding:2px;stroke:var(--teal);stroke-width:1.45;flex-shrink:0}
 .paths a:hover,.newsgrid a:hover h3,.more{color:var(--teal);text-decoration:underline;text-underline-offset:5px}
 #news,#about,.location-page{background:#f1f5f4}
@@ -54,7 +91,7 @@ header img{width:min(62vw,228px)}header .bar{height:82px}
 #toggle{padding:10px 0}
 .lead,.newsgrid,#about .split,.grid{grid-template-columns:1fr;gap:0}
 .lead-copy{padding:38px 6vw}
-.lead h1{font-size:min(11.1vw,64px);margin:18px 0}
+.lead h1{font-size:min(9.8vw,64px);margin:18px 0}
 .lead p{font-size:16px;margin:0 0 22px}
 .visual{aspect-ratio:1.8}
 .paths{display:block;padding:8px 0}
