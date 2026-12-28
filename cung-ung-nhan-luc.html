@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cung ứng nhân lực | IRETAS</title>
+<meta name="description" content="IRETAS kết nối doanh nghiệp và người tìm việc dựa trên nhiệm vụ thực tế, năng lực chuyên môn và mục tiêu phát triển của ứng viên.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="academic.css?v=areas3">
+</head>
+<body id="home">
+<header><div class="wrap bar">
+<a href="index.html#home"><img src="logo-iretas.svg" alt="IRETAS – Kết nối Tri thức – Kiến tạo Giá trị" width="214"></a>
+<button id="toggle" aria-expanded="false" aria-controls="nav">☰ Menu</button>
+<nav id="nav"><details class="institute"><summary>Về Viện</summary>
+<div><a href="index.html#about">Giới thiệu chung</a><a href="lanh-dao-vien.html">Lãnh đạo Viện</a><a href="phap-ly.html">Pháp lý</a></div>
+</details><a href="nghien-cuu.html">Nghiên cứu</a><a href="dao-tao.html">Đào tạo</a><a aria-current="page" class="active" href="cung-ung-nhan-luc.html">Cung ứng nhân lực</a><a href="index.html#news">Tin tức</a><a href="index.html#faq">Hỏi đáp</a><a class="contact" href="lien-he.html">Liên hệ <span aria-hidden="true">→</span></a></nav>
+</div></header>
+<main class="area">
+<section class="area-intro"><div class="wrap">
+<div><small><a href="index.html#fields">LĨNH VỰC TRỌNG TÂM</a></small><h1>Cung ứng nhân lực</h1>
+<p>IRETAS kết nối doanh nghiệp và người tìm việc dựa trên nhiệm vụ thực tế, năng lực chuyên môn và mục tiêu phát triển của ứng viên.</p><a class="btn" href="lien-he.html">Liên hệ tuyển dụng <span>→</span></a></div>
+<div class="scene scene2" role="img" aria-label="Nhà tuyển dụng trao đổi với ứng viên"></div>
+</div></section>
+<section class="wrap block"><h2>Chuẩn bị cho tuyển dụng</h2><div class="grid"><article><small>01</small><h3>Xác định nhu cầu</h3><p>Doanh nghiệp mô tả vị trí, số lượng, nơi làm việc, khoảng thu nhập và kết quả mong đợi trong những tháng đầu.</p></article><article><small>02</small><h3>Chuẩn bị hồ sơ</h3><p>Ứng viên chọn kinh nghiệm liên quan, nêu rõ trách nhiệm của mình và đính kèm sản phẩm được phép chia sẻ.</p></article><article><small>03</small><h3>Trao đổi hai chiều</h3><p>Hai bên thống nhất tiêu chí đánh giá, nội dung phỏng vấn và thời gian phản hồi để ứng viên chủ động chuẩn bị.</p></article></div>
+<div class="practice"><h2>Gửi yêu cầu tới Viện</h2><p>Nếu cần tuyển người, hãy gửi bản mô tả công việc và thời điểm dự kiến nhận việc. Nếu đang tìm việc, hãy ghi rõ vị trí mong muốn và cách liên hệ. Không cần gửi giấy tờ tùy thân trong lần trao đổi đầu tiên.</p></div>
+<div class="related"><a href="nghien-cuu.html">Nghiên cứu →</a><a href="dao-tao.html">Đào tạo →</a></div></section>
+</main>
+<footer id="contact">
+<address class="wrap footer-info">
+<div><strong>Địa chỉ:</strong><a href="lien-he.html#map">Tầng 3, phòng 303, 233 Hoàng Cầu, Đống Đa, Hà Nội</a></div>
+<div><strong>Điện thoại:</strong><div class="phones"><a href="tel:0976902268">0976 902 268</a><span>0123 xxx xxx</span><span>0912 xxx xxx</span></div></div>
+<div><strong>Email:</strong><a href="mailto:contact@iretas.com">contact@iretas.com</a></div>
+</address>
+<div class="wrap bar">© IRETAS.com <a href="index.html">Về trang chủ →</a></div></footer>
+<script>
+const menu = document.querySelector('#toggle');
+const nav = document.querySelector('nav');
+const institute = nav.querySelector('.institute');
+function show(open) {
+  if (!open) institute.open = false;
+  menu.setAttribute('aria-expanded', String(open));
+  nav.classList.toggle('open', open);
+}
+menu.onclick = () => show(!nav.classList.contains('open'));
+document.addEventListener('click', e => {if (!menu.contains(e.target) && !e.target.closest(".institute summary")) show(false)});
+document.addEventListener('keydown', e => {if (e.key !== 'Escape') return;
+  if (institute.open) {
+    institute.open = false;
+    institute.querySelector('summary').focus();
+  } else if (nav.classList.contains('open')) {
+    show(false);
+    menu.focus();
+  }});
+</script></body></html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đào tạo | IRETAS</title>
+<meta name="description" content="Bắt đầu từ một công việc cụ thể, người học thực hành, nhận phản hồi và hoàn thiện sản phẩm có thể đưa vào hồ sơ ứng tuyển.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="academic.css?v=areas3">
+</head>
+<body id="home">
+<header><div class="wrap bar">
+<a href="index.html#home"><img src="logo-iretas.svg" alt="IRETAS – Kết nối Tri thức – Kiến tạo Giá trị" width="214"></a>
+<button id="toggle" aria-expanded="false" aria-controls="nav">☰ Menu</button>
+<nav id="nav"><details class="institute"><summary>Về Viện</summary>
+<div><a href="index.html#about">Giới thiệu chung</a><a href="lanh-dao-vien.html">Lãnh đạo Viện</a><a href="phap-ly.html">Pháp lý</a></div>
+</details><a href="nghien-cuu.html">Nghiên cứu</a><a aria-current="page" class="active" href="dao-tao.html">Đào tạo</a><a href="cung-ung-nhan-luc.html">Cung ứng nhân lực</a><a href="index.html#news">Tin tức</a><a href="index.html#faq">Hỏi đáp</a><a class="contact" href="lien-he.html">Liên hệ <span aria-hidden="true">→</span></a></nav>
+</div></header>
+<main class="area">
+<section class="area-intro"><div class="wrap">
+<div><small><a href="index.html#fields">LĨNH VỰC TRỌNG TÂM</a></small><h1>Đào tạo</h1>
+<p>Bắt đầu từ một công việc cụ thể, người học thực hành, nhận phản hồi và hoàn thiện sản phẩm có thể đưa vào hồ sơ ứng tuyển.</p><a class="btn" href="lien-he.html">Hỏi về chương trình học <span>→</span></a></div>
+<div class="scene scene1" role="img" aria-label="Giảng viên hướng dẫn học viên thực hành trên máy tính"></div>
+</div></section>
+<section class="wrap block"><h2>Ba nội dung thực hành</h2><div class="grid"><article><small>01</small><h3>Ứng dụng AI trong công việc</h3><p>Viết yêu cầu rõ ràng cho công cụ AI, đối chiếu kết quả với tài liệu gốc và loại bỏ thông tin cá nhân trước khi chia sẻ dữ liệu.</p></article><article><small>02</small><h3>Trình bày kết quả</h3><p>Từ một bảng dữ liệu, chọn biểu đồ phù hợp và viết bản tóm tắt một trang để người quản lý có thể đưa ra quyết định.</p></article><article><small>03</small><h3>Chuẩn bị phỏng vấn</h3><p>Chọn một dự án đã thực hiện, mô tả phần việc cá nhân và tập trả lời câu hỏi về cách xử lý tình huống khó.</p></article></div>
+<div class="practice"><h2>Bài tập tự luyện trong 30 phút</h2><p>Chọn một vị trí bạn quan tâm. Dành 10 phút tìm ba yêu cầu chính, 15 phút viết một ví dụ thực tế cho mỗi yêu cầu và 5 phút đọc lại để bỏ các nhận xét chung chung.</p></div>
+<div class="related"><a href="nghien-cuu.html">Nghiên cứu →</a><a href="cung-ung-nhan-luc.html">Cung ứng nhân lực →</a></div></section>
+</main>
+<footer id="contact">
+<address class="wrap footer-info">
+<div><strong>Địa chỉ:</strong><a href="lien-he.html#map">Tầng 3, phòng 303, 233 Hoàng Cầu, Đống Đa, Hà Nội</a></div>
+<div><strong>Điện thoại:</strong><div class="phones"><a href="tel:0976902268">0976 902 268</a><span>0123 xxx xxx</span><span>0912 xxx xxx</span></div></div>
+<div><strong>Email:</strong><a href="mailto:contact@iretas.com">contact@iretas.com</a></div>
+</address>
+<div class="wrap bar">© IRETAS.com <a href="index.html">Về trang chủ →</a></div></footer>
+<script>
+const menu = document.querySelector('#toggle');
+const nav = document.querySelector('nav');
+const institute = nav.querySelector('.institute');
+function show(open) {
+  if (!open) institute.open = false;
+  menu.setAttribute('aria-expanded', String(open));
+  nav.classList.toggle('open', open);
+}
+menu.onclick = () => show(!nav.classList.contains('open'));
+document.addEventListener('click', e => {if (!menu.contains(e.target) && !e.target.closest(".institute summary")) show(false)});
+document.addEventListener('keydown', e => {if (e.key !== 'Escape') return;
+  if (institute.open) {
+    institute.open = false;
+    institute.querySelector('summary').focus();
+  } else if (nav.classList.contains('open')) {
+    show(false);
+    menu.focus();
+  }});
+</script></body></html>
