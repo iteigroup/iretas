@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thông tin pháp lý | IRETAS</title>
+<meta name="description" content="Thông tin về Viện IRETAS và đầu mối xác minh hồ sơ pháp lý.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="academic.css?v=org1">
+</head>
+<body id="home">
+<header><div class="wrap bar">
+<a href="index.html#home"><img src="logo-iretas.svg" alt="IRETAS – Kết nối Tri thức – Kiến tạo Giá trị" width="214"></a>
+<button id="toggle" aria-expanded="false" aria-controls="nav">☰ Menu</button>
+<nav id="nav"><details class="institute"><summary>Về Viện</summary>
+<div><a href="index.html#about">Giới thiệu chung</a><a href="lanh-dao-vien.html">Lãnh đạo Viện</a><a aria-current="page" href="phap-ly.html">Pháp lý</a></div>
+</details><a href="index.html#research">Nghiên cứu</a><a href="index.html#training">Đào tạo</a><a href="index.html#talent">Cung ứng nhân lực</a><a href="index.html#news">Tin tức</a><a href="index.html#faq">Hỏi đáp</a><a class="contact" href="lien-he.html">Liên hệ <span aria-hidden="true">→</span></a></nav>
+</div></header>
+<main class="wrap block legal">
+<small><a href="index.html#about">VỀ VIỆN</a></small>
+<h1>Thông tin pháp lý</h1>
+<dl>
+<dt>Tên đơn vị</dt><dd>Viện Nghiên cứu, Đào tạo và Cung ứng nhân lực chất lượng cao</dd>
+<dt>Tên viết tắt</dt><dd>IRETAS</dd>
+<dt>Địa chỉ liên hệ</dt><dd><a href="lien-he.html#map">Tầng 3, phòng 303, 233 Hoàng Cầu, Đống Đa, Hà Nội</a></dd>
+<dt>Viện trưởng</dt><dd><a href="lanh-dao-vien.html">Ông Đinh Khắc Tuấn</a></dd>
+</dl>
+<section><h2>Xác minh hồ sơ</h2>
+<p>Website hiện chưa đăng tải quyết định thành lập và giấy chứng nhận đăng ký hoạt động của Viện. Để đối chiếu thông tin, vui lòng gửi tên văn bản cần xác minh và thông tin liên hệ đến Viện.</p>
+<a class="btn" href="mailto:contact@iretas.com?subject=Xác%20minh%20hồ%20sơ%20IRETAS">contact@iretas.com <span>→</span></a></section>
+</main>
+<footer id="contact">
+<address class="wrap footer-info">
+<div><strong>Địa chỉ:</strong><a href="lien-he.html#map">Tầng 3, phòng 303, 233 Hoàng Cầu, Đống Đa, Hà Nội</a></div>
+<div><strong>Điện thoại:</strong><div class="phones"><a href="tel:0976902268">0976 902 268</a><span>0123 xxx xxx</span><span>0912 xxx xxx</span></div></div>
+<div><strong>Email:</strong><a href="mailto:contact@iretas.com">contact@iretas.com</a></div>
+</address>
+<div class="wrap bar">© IRETAS.com <a href="index.html">Về trang chủ →</a></div></footer>
+<script>
+const menu = document.querySelector('#toggle');
+const nav = document.querySelector('nav');
+const institute = nav.querySelector('.institute');
+function show(open) {
+  if (!open) institute.open = false;
+  menu.setAttribute('aria-expanded', String(open));
+  nav.classList.toggle('open', open);
+}
+menu.onclick = () => show(!nav.classList.contains('open'));
+document.addEventListener('click', e => {if (!menu.contains(e.target) && !e.target.closest(".institute summary")) show(false)});
+document.addEventListener('keydown', e => {if (e.key !== 'Escape') return;
+  if (institute.open) {
+    institute.open = false;
+    institute.querySelector('summary').focus();
+  } else if (nav.classList.contains('open')) {
+    show(false);
+    menu.focus();
+  }});
+</script></body></html>
