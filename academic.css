@@ -130,7 +130,7 @@ nav.open{max-height:75vh;overflow-y:auto}
 .profiles figure{margin:0;background:white;box-shadow:0 8px 24px #061f4809}
 .portrait{overflow:hidden;aspect-ratio:0.87;position:relative}
 .portrait img{position:absolute;top:0;left:0;width:200%;max-width:none;display:block}
-.profiles figure+figure img{left:-100%}
+.branches figure img{left:-100%}
 .profiles figcaption{border-top:3px solid var(--teal);padding:22px 12px 26px}
 .profiles h2{font-size:clamp(23px,2.1vw,30px);margin:0 0 6px}
 .profiles p{margin:0;color:var(--teal);font-weight:600}
@@ -148,14 +148,13 @@ nav.open{max-height:75vh;overflow-y:auto}
 /* Sơ đồ tổ chức */
 .profiles{display:block;max-width:1200px;--line-color:#70a69e}
 .profiles figure{position:relative;margin:auto;display:flex;align-items:center;text-align:left;width:min(100%,462px);border-left:5px solid var(--navy)}
-.profiles figure+figure{margin-top:30px;border-color:var(--teal)}
 .profiles .portrait{width:124px;flex:none}
 .profiles figcaption{padding:12px 16px;border:none}
 .profiles figcaption h2{font-size:clamp(20px,2.1vw,26px)}
 .profiles figcaption p{font-size:15px}
 .profiles .leader-call{margin-top:6px;min-height:40px;padding:0 12px}
-.profiles figure:after,.branches li:before{content:'';position:absolute;background:var(--line-color);width:2px;left:50%;top:100%;height:30px}
-.profiles figure:after{margin-left:-3.5px}
+.profiles>figure:after,.branches li:before{content:'';position:absolute;background:var(--line-color);width:2px;left:50%;top:100%;height:30px}
+.profiles>figure:after{margin-left:-3.5px}
 .branches{position:relative;display:grid;grid-template-columns:repeat(4,1fr);margin:48px 0 0;padding:0;list-style:none}
 .branches:before{content:'';position:absolute;top:-24px;left:12.5%;right:12.5%;height:2px;background:var(--line-color)}
 .branches li{position:relative;margin:0 9px;background:white;padding:22px 15px;border-top:3px solid var(--teal)}
@@ -189,18 +188,7 @@ nav.open{max-height:75vh;overflow-y:auto}
 .legal dd{border:none;padding-top:0}
 .legal .btn{padding:10px;font-size:14px}
 }
-.profiles figure+figure:after{height:26px}
 .branches li{display:flex;flex-direction:column}
-.branches li p{flex:1;margin-bottom:18px}
-.staff{display:flex;align-items:center;gap:10px;text-align:left;padding:12px 0;border-top:1px solid #dae5e5;color:#50647a;font-size:13px}
-.staff strong{display:block;font-size:15px;color:var(--navy)}
-@media(max-width:900px){.profiles figure+figure:after{height:14px}}
-.directory .fiction{font-size:14px;color:#42566c;margin:-15px auto 28px;text-wrap:balance}
-.avatar{width:52px;aspect-ratio:1;flex:none;border-radius:50%;background:url(staff.webp) 0 0/400% 200% no-repeat}
-.av1,.av5{background-position-x:33.333%}
-.av2,.av6{background-position-x:66.667%}
-.av3,.av7{background-position-x:100%}
-.av4,.av5,.av6,.av7{background-position-y:100%}
 .branches h2 a,article h3 a{font-weight:inherit}
 .branches h2 a:hover,article h3 a:hover{color:var(--teal);text-decoration:underline}
 .area-intro{background:var(--navy);color:white}
@@ -224,4 +212,25 @@ nav.open{max-height:75vh;overflow-y:auto}
 .area-intro p{font-size:16px}
 .area .grid{grid-template-columns:1fr}
 .area article{padding:20px 0 0}
+}
+.profiles .branches figure{border:0;box-shadow:none;display:block;width:100%;text-align:center}
+.branches .portrait{width:88px;aspect-ratio:1;border-radius:50%;margin:auto}
+.branches figcaption{padding:10px 0 0}
+.branches h2,.branches figcaption h2{font-size:clamp(19px,1.45vw,22px);text-wrap:balance}
+.branches li p{font-size:15px;color:var(--teal);font-weight:600}
+.branches li{align-self:start}
+.departments{margin:40px 9px 0;border-top:1px solid var(--line);padding-top:24px}
+.departments h2{font-size:32px;margin:0 0 22px}
+.units{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:left}
+.units>div{padding:18px;background:white;border-top:3px solid var(--navy)}
+.units h3{font:600 16px/1.5 'Be Vietnam Pro',sans-serif;letter-spacing:0;margin:0 0 10px}
+.units a:hover{color:var(--teal)}
+.units p{color:#42566c;font-size:14px;font-weight:400}
+@media(max-width:900px){
+.profiles>figure:after{height:14px}
+.profiles .branches figure{display:flex;text-align:left;gap:12px}
+.branches .portrait{width:28%;margin:0}
+.branches figcaption{padding:0}
+.departments{max-width:462px;margin-inline:auto}
+.units{grid-template-columns:1fr}
 }
