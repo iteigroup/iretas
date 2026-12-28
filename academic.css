@@ -53,9 +53,9 @@ small{color:var(--teal);font-size:12px;letter-spacing:1.8px}
 small:before{background:var(--gold);width:36px}
 .lead small{color:white;letter-spacing:3px;font-size:14px}
 h1,h2,h3,.story h1,.story h2{font-family:Lora,serif;font-weight:500;letter-spacing:-.02em;line-height:1.32}
-.lead h1{font-size:min(4.5vw,76px);margin:26px 0 18px;line-height:1.26}
-.lead i{display:block;color:#89e2cc;white-space:nowrap}
-.lead p{font-size:clamp(17px,1.4vw,22px);color:#eff4fa;max-width:23em;line-height:1.5;margin-bottom:32px}
+.lead h1{font-size:min(3.3vw,55px);margin:26px 0 18px;line-height:1.26}
+.lead i{white-space:nowrap}
+.lead p{font:500 clamp(17px,1.7vw,27px) Lora,serif;color:#89e2cc;line-height:1.5;margin-bottom:32px}
 .lead .btn{background:var(--gold);color:var(--navy);gap:32px}
 .lead .btn:hover{background:#ffda78}
 .visual{position:relative;overflow:hidden}
@@ -91,8 +91,8 @@ header img{width:min(62vw,228px)}header .bar{height:82px}
 #toggle{padding:10px 0}
 .lead,.newsgrid,#about .split,.grid{grid-template-columns:1fr;gap:0}
 .lead-copy{padding:38px 6vw}
-.lead h1{font-size:min(9.8vw,64px);margin:18px 0}
-.lead p{font-size:16px;margin:0 0 22px}
+.lead h1{font-size:min(7.2vw,48px);margin:18px 0}
+.lead p{font-size:min(4.8vw,24px);margin:0 0 22px}
 .visual{aspect-ratio:1.8}
 .paths{display:block;padding:8px 0}
 .paths a{padding:18px 0;border:0;border-bottom:1px solid var(--line);gap:16px}
