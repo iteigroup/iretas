@@ -1,0 +1,72 @@
+:root{--navy:#061f48;--teal:#006f60;--gold:#ffbd25;--line:#cbd6dc}
+body{color:var(--navy)}
+.wrap{max-width:1380px;width:88%}
+header{box-shadow:none;border-top:5px solid var(--navy)}
+header .bar{height:100px}
+header img{width:264px}
+header nav{gap:clamp(15px,2.1vw,40px);font-size:15px}
+nav a{white-space:nowrap}
+nav a:hover,nav .active{color:var(--teal)}
+.btn,.contact{display:inline-flex;align-items:center;gap:22px;color:white;background:var(--teal);padding:12px 23px;border:0;border-radius:0}
+.contact:hover,.btn:hover{background:#034f49;color:white}
+.lead{background:var(--navy);color:white;display:grid;grid-template-columns:48% 52%;position:relative;overflow:hidden}
+.lead-copy{padding:clamp(58px,5vw,98px) 1vw clamp(58px,5vw,98px) max(6vw,calc(50vw - 690px));position:relative;z-index:1}
+.lead-copy:after{content:"";position:absolute;pointer-events:none;right:0;bottom:0;width:48%;height:65%;background:repeating-radial-gradient(ellipse at 120% 125%,transparent 0 10px,#58b9ab44 11px,transparent 12px);mask-image:linear-gradient(135deg,transparent 35%,black)}
+small{color:var(--teal);font-size:12px;letter-spacing:1.8px}
+small:before{background:var(--gold);width:36px}
+.lead small{color:white;letter-spacing:3px;font-size:14px}
+h1,h2,h3,.story h1,.story h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.03em}
+.lead h1{font-size:min(5.1vw,84px);margin:26px 0 18px;line-height:1.1}
+.lead i{display:block;color:#89e2cc;white-space:nowrap}
+.lead p{font-size:clamp(17px,1.4vw,22px);color:#eff4fa;max-width:23em;line-height:1.5;margin-bottom:32px}
+.lead .btn{background:var(--gold);color:var(--navy);gap:32px}
+.lead .btn:hover{background:#ffda78}
+.visual{position:relative;overflow:hidden}
+.visual img{position:absolute;top:0;right:0;width:186%;height:114%;object-fit:cover;object-position:85% 0;max-width:none}
+.paths{display:grid;grid-template-columns:repeat(3,1fr);padding:36px 0}
+.paths a{display:flex;align-items:center;gap:20px;padding:0 2.6vw;border-right:1px solid var(--line)}
+.paths a:first-child{padding-left:0}
+.paths a:last-child{padding-right:0;border:none}
+.paths b{font:normal clamp(22px,2vw,34px) Georgia,'Times New Roman',serif;letter-spacing:-.03em}
+.paths span{margin-left:auto;color:var(--teal);font-size:26px}
+.paths svg,article svg{width:44px;background:none;padding:2px;stroke:var(--teal);stroke-width:1.45;flex-shrink:0}
+.paths a:hover,.newsgrid a:hover h3,.more{color:var(--teal);text-decoration:underline;text-underline-offset:5px}
+#news,#about,.location-page{background:#f1f5f4}
+h2{font-size:clamp(36px,3.35vw,56px)}
+h3{font-size:clamp(26px,2.1vw,36px)}
+#news h2{margin-top:0}
+.newsgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:5%}
+.newsgrid img{width:100%;aspect-ratio:2/1;display:block;object-fit:cover;margin-bottom:22px}
+.newsgrid>div a{display:grid;grid-template-columns:38% 1fr;align-items:center;gap:6%;padding:26px 0;border-top:1px solid #acbcbd}
+.newsgrid>div img{aspect-ratio:1.25;margin:0}
+.newsgrid>div h3{font-size:clamp(22px,1.85vw,30px)}
+.newsgrid small:before{display:none}
+time{font-size:14px;color:#51627a;font-weight:400}
+article,.story img,.location iframe{border-radius:0;box-shadow:none}
+article{border:0;border-top:3px solid var(--teal);padding:26px 12px 26px 0;--accent:var(--teal)}
+article summary{color:var(--teal)}
+#about .split{gap:5%;grid-template-columns:40% 55%}
+footer{background:var(--navy);border-top:4px solid var(--gold)}
+@media(max-width:1190px){header img{width:216px}header nav{font-size:14px;gap:15px}.paths a{gap:12px}}
+@media(max-width:1050px){header .bar{height:86px}header nav.open{gap:0}.lead-copy{padding-block:48px}.paths svg{width:34px}.paths b{font-size:20px}.newsgrid>div a{padding:14px 0}.newsgrid>div h3{font-size:20px}}
+@media(max-width:800px){
+header img{width:min(62vw,228px)}header .bar{height:82px}
+#toggle{padding:10px 0}
+.lead,.newsgrid,#about .split,.grid{grid-template-columns:1fr;gap:0}
+.lead-copy{padding:38px 6vw}
+.lead h1{font-size:min(11.1vw,64px);margin:18px 0}
+.lead p{font-size:16px;margin:0 0 22px}
+.visual{aspect-ratio:1.8}
+.paths{display:block;padding:8px 0}
+.paths a{padding:18px 0;border:0;border-bottom:1px solid var(--line);gap:16px}
+.paths b{font-size:24px}
+.block{padding:40px 0}
+.newsgrid>div{margin-top:24px}
+.newsgrid small{font-size:10px;letter-spacing:1px}
+.newsgrid>div h3{margin:6px 0}
+#about p{margin-top:24px}
+}
+.paths span,.contact span{transform:rotate(-45deg)}
+.lead p{text-wrap:balance}
+.lead-copy:after{z-index:-1}
+.footer-info .phones span{font-size:16px}
