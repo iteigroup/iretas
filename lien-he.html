@@ -12,7 +12,9 @@
 <header><div class="wrap bar">
 <a href="index.html#home"><img src="logo-iretas.svg" alt="IRETAS – Kết nối Tri thức – Kiến tạo Giá trị" width="214"></a>
 <button id="toggle" aria-expanded="false" aria-controls="nav">☰ Menu</button>
-<nav id="nav"><a href="index.html#about">Về Viện</a><a href="index.html#research">Nghiên cứu</a><a href="index.html#training">Đào tạo</a><a href="index.html#talent">Cung ứng nhân lực</a><a href="index.html#news">Tin tức</a><a href="index.html#faq">Hỏi đáp</a><a aria-current="page" class="contact" href="lien-he.html">Liên hệ <span aria-hidden="true">→</span></a></nav>
+<nav id="nav"><details class="institute"><summary>Về Viện</summary>
+<div><a href="index.html#about">Giới thiệu chung</a><a href="index.html#lanh-dao-vien">Lãnh đạo Viện</a></div>
+</details><a href="index.html#research">Nghiên cứu</a><a href="index.html#training">Đào tạo</a><a href="index.html#talent">Cung ứng nhân lực</a><a href="index.html#news">Tin tức</a><a href="index.html#faq">Hỏi đáp</a><a aria-current="page" class="contact" href="lien-he.html">Liên hệ <span aria-hidden="true">→</span></a></nav>
 </div></header>
 <main class="reach">
 <div class="wrap block location">
@@ -40,11 +42,20 @@
 <script>
 const menu = document.querySelector('#toggle');
 const nav = document.querySelector('nav');
+const institute = nav.querySelector('.institute');
 function show(open) {
+  if (!open) institute.open = false;
   menu.setAttribute('aria-expanded', String(open));
   nav.classList.toggle('open', open);
 }
 menu.onclick = () => show(!nav.classList.contains('open'));
-document.addEventListener('click', e => {if (!menu.contains(e.target)) show(false)});
-document.addEventListener('keydown', e => {if(e.key==='Escape') show(false)});
+document.addEventListener('click', e => {if (!menu.contains(e.target) && !e.target.closest(".institute summary")) show(false)});
+document.addEventListener('keydown', e => {if (e.key !== 'Escape') return;
+  if (institute.open) {
+    institute.open = false;
+    institute.querySelector('summary').focus();
+  } else if (nav.classList.contains('open')) {
+    show(false);
+    menu.focus();
+  }});
 </script></body></html>

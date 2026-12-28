@@ -12,7 +12,9 @@
 <header><div class="wrap bar">
 <a href="#home"><img src="logo-iretas.svg" alt="IRETAS – Kết nối Tri thức – Kiến tạo Giá trị" width="214"></a>
 <button id="toggle" aria-expanded="false" aria-controls="nav">☰ Menu</button>
-<nav id="nav"><a href="#about">Về Viện</a><a href="#research">Nghiên cứu</a><a href="#training">Đào tạo</a><a href="#talent">Cung ứng nhân lực</a><a href="#news">Tin tức</a><a href="#faq">Hỏi đáp</a><a class="contact" href="lien-he.html">Liên hệ <span aria-hidden="true">→</span></a></nav>
+<nav id="nav"><details class="institute"><summary>Về Viện</summary>
+<div><a href="#about">Giới thiệu chung</a><a href="#lanh-dao-vien">Lãnh đạo Viện</a></div>
+</details><a href="#research">Nghiên cứu</a><a href="#training">Đào tạo</a><a href="#talent">Cung ứng nhân lực</a><a href="#news">Tin tức</a><a href="#faq">Hỏi đáp</a><a class="contact" href="lien-he.html">Liên hệ <span aria-hidden="true">→</span></a></nav>
 </div></header>
 <main>
 <section class="lead">
@@ -59,6 +61,16 @@
 </section>
 <section id="about"><div class="wrap block split"><div><small>GIỚI THIỆU</small><h2>Về Viện IRETAS</h2><a class="more" href="sinh-vien-ai.html#leaders">Ban Điều hành và Hội đồng Khoa học →</a></div>
 <p>IRETAS hướng đến việc gắn đào tạo với nhu cầu sử dụng nhân lực. Từ những công việc cụ thể tại doanh nghiệp, Viện xác định kỹ năng cần thiết, xây dựng nội dung thực hành và kết nối người học với cơ hội nghề nghiệp phù hợp.</p></div></section>
+<section id="lanh-dao-vien" aria-labelledby="leadership-title">
+<div class="wrap block">
+<small>VỀ VIỆN</small>
+<h2 id="leadership-title">Lãnh đạo Viện</h2>
+<div class="leaders">
+<div><h3>Ông Đinh Khắc Tuấn</h3><p>Viện trưởng</p></div>
+<div><h3>Bà Anh Bình</h3><p>Phó Viện trưởng thường trực</p></div>
+</div>
+</div>
+</section>
 <section class="wrap block split" id="faq"><h2>Câu hỏi thường gặp</h2><div>
 <details><summary>Người học nên bắt đầu từ đâu?</summary>Chọn một vị trí bạn muốn ứng tuyển, đọc các yêu cầu và so sánh với những việc bạn đã làm được. Ưu tiên rèn luyện kỹ năng còn thiếu qua một dự án nhỏ.</details>
 <details><summary>Doanh nghiệp cần chuẩn bị gì khi tìm nhân lực?</summary>Chuẩn bị mô tả công việc, số lượng cần tuyển, kỹ năng bắt buộc, địa điểm làm việc, mức thu nhập và thời gian dự kiến tiếp nhận.</details>
@@ -75,15 +87,24 @@
 <script>
 const menu = document.querySelector('#toggle');
 const nav = document.querySelector('nav');
+const institute = nav.querySelector('.institute');
 function show(open) {
+  if (!open) institute.open = false;
   menu.setAttribute('aria-expanded', String(open));
   nav.classList.toggle('open', open);
 }
 menu.onclick = () => show(!nav.classList.contains('open'));
-document.addEventListener('click', e => {if (!menu.contains(e.target)) show(false)});
-document.addEventListener('keydown', e => {if(e.key==='Escape') show(false)});
+document.addEventListener('click', e => {if (!menu.contains(e.target) && !e.target.closest(".institute summary")) show(false)});
+document.addEventListener('keydown', e => {if (e.key !== 'Escape') return;
+  if (institute.open) {
+    institute.open = false;
+    institute.querySelector('summary').focus();
+  } else if (nav.classList.contains('open')) {
+    show(false);
+    menu.focus();
+  }});
 function update() {
-  for(const link of nav.children) link.classList.toggle('active', link.hash === (location.hash || '#home'));
+  for(const link of nav.querySelectorAll("a")) link.classList.toggle('active', link.hash === (location.hash || '#home'));
   const target = document.getElementById(location.hash.slice(1));
   if(target?.matches('article')) target.querySelector('details').open = true;
 }
